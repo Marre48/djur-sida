@@ -10,9 +10,9 @@
 
 <body>
 
-<!-- Navigering -->
+<!-- NAVIGATION -->
 <header class="navbar">
-    <div class="logo">🐾 Djurvärlden</div>
+    <a class="logo" href="index.html">🐾 Djurvärlden</a>
 
     <nav>
         <a href="index.html" class="active">Hem</a>
@@ -23,207 +23,390 @@
 
 <main>
 
-    <!-- Hero -->
-    <section class="hero">
-        <div class="hero-text">
-            <p class="small-title">VÄLKOMMEN TILL DJURVÄRLDEN</p>
+<!-- INTRO -->
+<section class="hero">
 
-            <h1>
-                Upptäck världens<br>
-                <span>fantastiska djur.</span>
-            </h1>
+    <div class="hero-text">
+        <p class="small-title">VÄLKOMMEN TILL DJURVÄRLDEN</p>
 
-            <p>
-                Lär dig mer om djur, deras egenskaper,
-                historia och hur de lever. Informationen
-                kommer från välkända och pålitliga källor.
+        <h1>
+            Upptäck världens
+            <span>fantastiska djur.</span>
+        </h1>
+
+        <p>
+            Välkommen till Djurvärlden! Här kan du lära dig
+            mer om hundar och katter, deras historia,
+            egenskaper, beteende och hur de lever.
+            Upptäck vad som gör varje djur unikt!
+        </p>
+
+        <a href="#djur" class="button">
+            Utforska djuren →
+        </a>
+    </div>
+
+    <div class="hero-image">
+        <img
+            src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1000"
+            alt="Hund och katt tillsammans">
+    </div>
+
+</section>
+
+
+<!-- DJURKORT -->
+<section id="djur" class="section">
+
+    <div class="section-title">
+        <p class="small-title">UTFORSKA DJURVÄRLDEN</p>
+
+        <h2>Välj ditt favoritdjur</h2>
+
+        <p>
+            Vill du veta mer om hundar eller katter?
+            Välj ett djur och upptäck deras fantastiska värld.
+        </p>
+    </div>
+
+    <div class="animal-grid">
+
+        <!-- HUNDAR -->
+        <a href="hundar.html" class="animal-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=800"
+                alt="Golden retriever">
+
+            <div class="card-content">
+
+                <span class="category">DÄGGDJUR</span>
+
+                <h3>🐶 Hundar</h3>
+
+                <p>
+                    Lär dig om hundens historia, olika raser,
+                    sinnen, beteende och relation till människan.
+                </p>
+
+                <span class="read-more">
+                    Upptäck hundar →
+                </span>
+
+            </div>
+        </a>
+
+
+        <!-- KATTER -->
+        <a href="katter.html" class="animal-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=800"
+                alt="Katt">
+
+            <div class="card-content">
+
+                <span class="category">DÄGGDJUR</span>
+
+                <h3>🐱 Katter</h3>
+
+                <p>
+                    Upptäck kattens historia, olika raser,
+                    fantastiska sinnen och självständiga beteende.
+                </p>
+
+                <span class="read-more">
+                    Upptäck katter →
+                </span>
+
+            </div>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- JÄMFÖRELSE -->
+<section class="comparison section" id="jamforelse">
+
+    <div class="section-title">
+
+        <p class="small-title">LÄR DIG MER</p>
+
+        <h2>Hundar eller katter?</h2>
+
+        <p>
+            Båda är fantastiska husdjur, men de har olika
+            egenskaper och behov. Här kan du jämföra dem
+            och se vad som gör dem speciella.
+        </p>
+
+    </div>
+
+
+    <div class="comparison-grid">
+
+
+        <!-- HUNDAR -->
+        <article class="compare-card dog-compare">
+
+            <div class="compare-icon">🐶</div>
+
+            <h3>Hundar</h3>
+
+            <p class="compare-subtitle">
+                Den aktiva följeslagaren
             </p>
 
-            <a href="#djur" class="button">
-                Utforska djuren →
+            <ul>
+
+                <li>
+                    ❤️ Är ofta sociala och tycker om sällskap.
+                </li>
+
+                <li>
+                    🏃 Kan följa med på promenader och löprundor.
+                </li>
+
+                <li>
+                    🎾 Tycker ofta om lek och aktiviteter.
+                </li>
+
+                <li>
+                    🧠 Kan tränas att utföra många olika uppgifter.
+                </li>
+
+                <li>
+                    🤝 Kan skapa starka band till sin familj.
+                </li>
+
+            </ul>
+
+            <div class="best-for">
+
+                <strong>Passar ofta dig som:</strong>
+
+                <p>
+                    Gillar aktivitet, träning och att spendera
+                    mycket tid med ditt husdjur.
+                </p>
+
+            </div>
+
+            <a href="hundar.html" class="read-more">
+                Läs mer om hundar →
             </a>
-        </div>
 
-        <div class="hero-animal">🐕</div>
-    </section>
+        </article>
 
-    <!-- Djur -->
-    <section id="djur" class="animals">
 
-        <div class="section-title">
-            <p class="small-title">UTFORSKA</p>
-            <h2>Välj ett djur</h2>
-            <p>
-                Börja utforska information om några av våra
-                mest populära sällskapsdjur.
+        <!-- KATTER -->
+        <article class="compare-card cat-compare">
+
+            <div class="compare-icon">🐱</div>
+
+            <h3>Katter</h3>
+
+            <p class="compare-subtitle">
+                Den självständiga kompisen
             </p>
-        </div>
 
-        <div class="animal-grid">
+            <ul>
 
-            <!-- Hund -->
-            <a href="hundar.html" class="animal-card">
-                <div class="animal-image dog">🐶</div>
+                <li>
+                    🏡 Trivs ofta bra i hemmiljö.
+                </li>
 
-                <div class="card-content">
-                    <span class="category">DÄGGDJUR</span>
-                    <h3>Hundar</h3>
+                <li>
+                    🧼 Sköter mycket av sin pälsvård själva.
+                </li>
 
-                    <p>
-                        Lär dig om hundars historia,
-                        egenskaper, beteende och olika raser.
-                    </p>
+                <li>
+                    😺 Är ofta självständiga.
+                </li>
 
-                    <span class="read-more">Läs mer →</span>
-                </div>
+                <li>
+                    🐭 Har välutvecklade jaktinstinkter.
+                </li>
+
+                <li>
+                    ❤️ Kan vara mycket kärleksfulla och sällskapliga.
+                </li>
+
+            </ul>
+
+            <div class="best-for">
+
+                <strong>Passar ofta dig som:</strong>
+
+                <p>
+                    Uppskattar ett självständigt djur och vill
+                    ha en kompis hemma.
+                </p>
+
+            </div>
+
+            <a href="katter.html" class="read-more">
+                Läs mer om katter →
             </a>
 
-            <!-- Katt -->
-            <a href="katter.html" class="animal-card">
-                <div class="animal-image cat">🐱</div>
+        </article>
 
-                <div class="card-content">
-                    <span class="category">DÄGGDJUR</span>
-                    <h3>Katter</h3>
+    </div>
 
-                    <p>
-                        Upptäck kattens historia,
-                        beteende, egenskaper och olika raser.
-                    </p>
 
-                    <span class="read-more">Läs mer →</span>
-                </div>
-            </a>
+    <!-- VIKTIG FAKTA -->
+    <div class="comparison-note">
 
-        </div>
-    </section>
+        <h3>💡 Vilket djur är bäst?</h3>
 
-    <!-- Jämförelse -->
-    <section class="comparison">
+        <p>
+            Det finns inget djur som är bäst för alla.
+            Hundar behöver vanligtvis dagliga promenader
+            och mycket social kontakt. Katter kan ofta vara
+            mer självständiga, men behöver också lek,
+            omsorg och uppmärksamhet.
 
-        <div class="section-title">
-            <p class="small-title">JÄMFÖR DJUREN</p>
-            <h2>Hundar eller katter?</h2>
+            Båda behöver kärlek, trygghet, mat och ett
+            ansvarsfullt hem. Det viktigaste är att välja
+            ett djur som passar ens livsstil.
+        </p>
 
-            <p>
-                Båda är fantastiska husdjur, men de har olika
-                egenskaper och fördelar. Här kan du se vad
-                som gör dem speciella.
-            </p>
-        </div>
+    </div>
 
-        <div class="comparison-grid">
+</section>
 
-            <!-- Hundar -->
-            <div class="comparison-card dog-card">
 
-                <div class="comparison-emoji">🐶</div>
+<!-- VARFÖR ÄR DJUR BRA? -->
+<section class="section">
 
-                <h3>Varför är hundar bra?</h3>
+    <div class="section-title">
 
-                <ul>
-                    <li>❤️ Är ofta sociala och tycker om sällskap.</li>
-                    <li>🏃 Kan följa med på promenader och löprundor.</li>
-                    <li>🎾 Tycker ofta om lek och aktiviteter.</li>
-                    <li>🧠 Är ofta läraktiga och kan tränas till olika uppgifter.</li>
-                    <li>🤝 Kan skapa starka band till sin familj.</li>
-                </ul>
+        <p class="small-title">DJUR OCH MÄNNISKOR</p>
 
-                <div class="best-for">
-                    <strong>Passar ofta dig som:</strong>
-                    <p>
-                        Gillar aktivitet, promenader, träning
-                        och att spendera mycket tid med ditt husdjur.
-                    </p>
-                </div>
+        <h2>Varför tycker vi om djur?</h2>
 
-            </div>
+        <p>
+            Djur kan betyda mycket för människor
+            och bidra med glädje i vardagen.
+        </p>
 
-            <!-- Katter -->
-            <div class="comparison-card cat-card">
+    </div>
 
-                <div class="comparison-emoji">🐱</div>
+    <div class="feature-grid">
 
-                <h3>Varför är katter bra?</h3>
+        <article class="feature-card">
 
-                <ul>
-                    <li>🏡 Trivs ofta bra inomhus.</li>
-                    <li>🧼 Sköter mycket av sin pälsvård själva.</li>
-                    <li>😴 Är ofta självständiga.</li>
-                    <li>🐭 Har naturliga jaktinstinkter.</li>
-                    <li>❤️ Kan vara kärleksfulla och sällskapliga.</li>
-                </ul>
+            <div>❤️</div>
 
-                <div class="best-for">
-                    <strong>Passar ofta dig som:</strong>
-                    <p>
-                        Uppskattar ett mer självständigt husdjur
-                        och vill ha en kompis hemma.
-                    </p>
-                </div>
-
-            </div>
-
-        </div>
-
-        <!-- Viktig information -->
-        <div class="comparison-note">
-
-            <strong>💡 Visste du?</strong>
+            <h3>Sällskap</h3>
 
             <p>
-                Det finns inget husdjur som är bäst för alla.
-                Hundar och katter har olika behov och personligheter.
-                Hundar behöver vanligtvis dagliga promenader,
-                medan katter ofta kan vara mer självständiga.
-                Båda behöver kärlek, omsorg, mat och en trygg miljö.
-                Det viktigaste är att välja ett djur som passar
-                ens livsstil och som man kan ta hand om.
+                Hundar och katter kan ge sällskap
+                och skapa starka relationer med människor.
             </p>
 
-        </div>
+        </article>
 
-    </section>
+        <article class="feature-card">
 
-    <!-- Källor -->
-    <section class="sources">
+            <div>😊</div>
 
-        <div>
-            <p class="small-title">INFORMATION</p>
-
-            <h2>Pålitliga källor 📚</h2>
+            <h3>Glädje</h3>
 
             <p>
-                Vi vill att informationen på sidan ska vara
-                så korrekt och tydlig som möjligt.
-                Därför används välkända källor.
+                Att leka och umgås med djur kan
+                göra vardagen roligare och trevligare.
             </p>
-        </div>
 
-        <div class="source-list">
+        </article>
 
-            <div class="source">
-                <strong>Wikipedia</strong>
-                <span>Uppslagsverk</span>
-            </div>
+        <article class="feature-card">
 
-            <div class="source">
-                <strong>National Geographic</strong>
-                <span>Vetenskap & natur</span>
-            </div>
+            <div>🌱</div>
 
-            <div class="source">
-                <strong>WWF</strong>
-                <span>Natur & djurliv</span>
-            </div>
+            <h3>Ansvar</h3>
 
-        </div>
+            <p>
+                Att ta hand om ett djur lär oss
+                ansvar, omtanke och tålamod.
+            </p>
 
-    </section>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- KÄLLOR -->
+<section class="sources section">
+
+    <div class="section-title">
+
+        <p class="small-title">INFORMATION</p>
+
+        <h2>Pålitliga källor 📚</h2>
+
+        <p>
+            Vi använder etablerade källor för att
+            hitta information om djur och natur.
+        </p>
+
+    </div>
+
+    <div class="source-grid">
+
+        <a
+            href="https://www.nationalgeographic.com/animals"
+            target="_blank"
+            rel="noopener">
+
+            <strong>National Geographic</strong>
+
+            <span>
+                Vetenskap och natur →
+            </span>
+
+        </a>
+
+
+        <a
+            href="https://www.wwf.se/"
+            target="_blank"
+            rel="noopener">
+
+            <strong>WWF</strong>
+
+            <span>
+                Natur och djurliv →
+            </span>
+
+        </a>
+
+
+        <a
+            href="https://sv.wikipedia.org/"
+            target="_blank"
+            rel="noopener">
+
+            <strong>Wikipedia</strong>
+
+            <span>
+                Uppslagsverk →
+            </span>
+
+        </a>
+
+    </div>
+
+</section>
 
 </main>
 
-<!-- Footer -->
+
+<!-- FOOTER -->
 <footer>
 
     <div class="footer-logo">
@@ -231,7 +414,7 @@
     </div>
 
     <p>
-        En enkel webbplats om djur och natur.
+        En webbplats om hundar, katter och djurens fantastiska värld.
     </p>
 
     <p class="copyright">
